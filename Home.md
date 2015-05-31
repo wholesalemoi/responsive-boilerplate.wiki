@@ -5,22 +5,6 @@
 </head>
 <body>
 <h1>scrollable-panels</h1>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <div class="scrollable-panels-parent">
 <div class="scrollable-panels-scroll-parent">
 <div class="scrollable-panels-image-parent">
@@ -42,7 +26,7 @@
 <img class="scrollable-panels-image" draggable="false" alt="image alt" src="http://i.ebayimg.com/00/s/NDExWDMwMA==/z/LtgAAOSwY45USTjK/$_57.JPG?set_id=80000000000"/>
 </div>
 <div class="scrollable-panels-image-parent">
-<img class="scrollable-panels-image" draggable="false" alt="image alt" src="http://i.ebayimg.com/00/s/NDExWDMwMA==/z/JzsAAOSwDN1UQTDF/$_57.JPG?set_id=80000000000"/>
+<img class="scrollable-panels-image" draggable="false" alt="image alt" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/288815/aboutus_zpsa4784768.jpg?set_id=80000000000"/>
 </div>
 </div>
 </div>
