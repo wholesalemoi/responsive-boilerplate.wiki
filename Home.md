@@ -24,7 +24,7 @@
 <div class="scrollable-panels-parent">
 <div class="scrollable-panels-scroll-parent">
 <div class="scrollable-panels-image-parent">
-<img class="scrollable-panels-image" draggable="false" alt="image alt" src="http://i.ebayimg.com/00/s/NDExWDMwMA==/z/r58AAOSwajVUQS0q/$_57.JPG?set_id=80000000000"/>
+<img class="scrollable-panels-image" draggable="false" alt="image alt" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/288815/chinslim.jpg"/>
 </div>
 <div class="scrollable-panels-image-parent">
 <img class="scrollable-panels-image" draggable="false" alt="image alt" src="http://i.ebayimg.com/00/s/NDExWDMwMA==/z/TA0AAOSwEppUQTa2/$_57.JPG?set_id=80000000000"/>
