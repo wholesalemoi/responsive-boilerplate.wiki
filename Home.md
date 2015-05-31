@@ -1,15 +1,10 @@
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0 , maximum-scale=2.0, user-scalable=yes"/>
-<link rel="Stylesheet" type="text/css" HREF="./scrollable-panels/style.css" />
-   
-</head>
-<body>
-<h1>scrollable-panels</h1>
-<div class="scrollable-panels-parent">
-<div class="scrollable-panels-scroll-parent">
-<div class="scrollable-panels-image-parent">
-<img class="scrollable-panels-image" draggable="false" alt="image alt" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/288815/chinslim.jpg?set_id=80000000000"/>
-</div>
+<body>![wholesale-moi logo](https://s3-us-west-2.amazonaws.com/s.cdpn.io/288815/wholesale-logo.png)
+  <h1>Ems Massager Pads Electrode Therapy </h1>
+  <div class="scrollable-panels-parent">
+    <div class="scrollable-panels-scroll-parent">
+      <div class="scrollable-panels-image-parent">
+        <img class="scrollable-panels-image" draggable="false" alt="image alt" src="http://i288.photobucket.com/albums/ll200/wholesaleme/images.jpg" />
+      </div>
 <div class="scrollable-panels-image-parent">
 <img class="scrollable-panels-image" draggable="false" alt="image alt" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/288815/face-slim.png?set_id=80000000000"/>
 </div>
