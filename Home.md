@@ -8,7 +8,7 @@
 <div class="scrollable-panels-parent">
 <div class="scrollable-panels-scroll-parent">
 <div class="scrollable-panels-image-parent">
-<img class="scrollable-panels-image" draggable="false" alt="image alt" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/288815/chinslim.jpg"/>
+<img class="scrollable-panels-image" draggable="false" alt="image alt" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/288815/chinslim.jpg?set_id=80000000000"/>
 </div>
 <div class="scrollable-panels-image-parent">
 <img class="scrollable-panels-image" draggable="false" alt="image alt" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/288815/face-slim.png?set_id=80000000000"/>
